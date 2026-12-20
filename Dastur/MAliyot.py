@@ -22,14 +22,21 @@ class Bank:
             self.balans = self.balans - yechish
             self.tarix.append(f"-{yechish} so'm ayirildi")
             return f"{self.ism} hissobingizdan {yechish} yechildi. Balans: {self.balans}"
+    def tarix_korish(self):
+        if self.tarix:
+            return self.tarix
+        else:
+            return "Sizda tarix mavjud emas."
 
-bank = Bank("Hurshidjon")
+
+
+
+bank = Bank("Jamshidtoy") 
 
 print(bank.get_balans())
-print(bank.pul_qoshish())
+print(bank.pul_qoshish())                                
 print(bank.pul_yechish())
-
-
-
-
+for i in bank.tarix:
+    print(i)
+print(bank.tarix)
          
